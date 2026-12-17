@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [janhq](https://github.com/janhq) project's [jan](https://github.com/janhq/jan). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original Apache-2.0 license is kept unchanged.
+
 # Jan - Open-source ChatGPT replacement
 
 <img width="2048" height="280" alt="github jan banner" src="https://github.com/user-attachments/assets/f3f87889-c133-433b-b250-236218150d3f" />
